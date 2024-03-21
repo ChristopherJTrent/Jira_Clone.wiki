@@ -2,4 +2,4 @@
 Welcome to the Jira_Clone wiki!
 
 # Jira Clone design documents
-* (Feature List)[feature-list]
+* [Feature List](feature-list)
