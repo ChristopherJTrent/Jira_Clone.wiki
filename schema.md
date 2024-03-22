@@ -1,0 +1,43 @@
+# Postgres Database Schema
+## `users`
+|column name|data type|details|
+|-----------|---------|-------|
+|`id`|integer|not null, primary key|
+|`username`|string|not null, indexed(unique)|
+|`email`|string|not null, indexed(unique)|
+|`password_digest`|string|not null|
+|`session_token`|string|not null, indexed(unique)|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+## `projects`
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`title`|string|not null, indexed|
+|`description`|string||
+|`owner_id`|integer|not null, foreign_key|
+* A project title is unique in the scope of its owner. I.E. An owner can't make two projects with the same name.  
+    This will be implemented as `t.index [:title, :owner_id], unique: true`
+
+## `epics`
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`title`|string|not null, indexed|
+|`description`|string||
+|`project_id`|integer|not null, foreign_key|
+* An epic's title is unique within the scope of its project.
+
+## `tasks`
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`title`|string|not null|
+|`description`|string||
+|`type`|string|not null|
+|`parent`|reference|not null, polymorphic|
+
+* type must be (`issue`|`task`|`checklist_item`)
+* title is unique within the scope of its epic.
+
