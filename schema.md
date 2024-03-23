@@ -35,6 +35,7 @@
 |`id`|integer|not null, primary key|
 |`title`|string|not null|
 |`description`|string||
+|`status`|`(todo\|in_progress\|complete)`|not null, default(false)|
 |`type`|string|not null|
 |`parent`|reference|not null, polymorphic|
 
