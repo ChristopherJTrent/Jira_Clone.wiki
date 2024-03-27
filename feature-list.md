@@ -1,3 +1,5 @@
+Jira is a project management platform that allows users to organize their work into projects, epics, and tasks.
+
 ### 1. Hosting
 
 ### 2. New Account creation, login, and a guest/demo account
