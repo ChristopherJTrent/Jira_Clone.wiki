@@ -41,8 +41,10 @@
 |`parent`|reference|not null, polymorphic|
 
 * type must be (`issue`|`task`|`checklist_item`)
-* title is unique within the scope of its epic.
+* title is unique within the scope of its epic
 * `parent` is a polymorphic foreign key that points to either an `epic` or another `task`
+    * When pointing to an `epic`, it represents that this object is either a task or an issue
+    * when pointing to a `task`, it means that this object represents a sub-task
 
 ## `memberships`
 |**column name**|**data type**|**details**|
