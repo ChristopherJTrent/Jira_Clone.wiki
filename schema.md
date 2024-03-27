@@ -43,3 +43,13 @@
 * type must be (`issue`|`task`|`checklist_item`)
 * title is unique within the scope of its epic.
 * `parent` is a polymorphic foreign key that points to either an `epic` or another `task`
+
+## `memberships`
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`member_id`|integer|not null, foreign key|
+|`project_id`|integer|not null, foreign key|
+
+* `member_id` is a foreign key pointing to `users`
+* `project_id` is a foreign key pointing to `projects`
