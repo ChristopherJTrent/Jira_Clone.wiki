@@ -18,6 +18,7 @@ Jira is a project management platform that allows users to organize their work i
 
 * A logged-in user can create a project
 * Logged-in users can join projects as collaborators
+* Users can only see projects of which they are a member. 
 ### 4. Epics (3 days)
 
 * A collaborator on a project can add an Epic to that project
