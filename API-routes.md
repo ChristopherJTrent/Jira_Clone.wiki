@@ -7,6 +7,7 @@
 			* `PUT/PATCH` ⇥ `#update`
 			* `DELETE` ⇥ `#delete`
 	* `/session` ⇥ `SessionController`
+                * `GET` ⇥ `#show` - refreshes a user's session
 		* `POST` ⇥ `#create`
 		* `DELETE` ⇥ `#delete`
 	* `/projects` ⇥ `ProjectController`
@@ -30,6 +31,4 @@
 		* `/:id`
 			* `PUT/PATCH` ⇥ `#update`
 			* `DELETE` ⇥ `#delete`
-	
-	
-	
+The only routes that permit unauthenticated access are `/api/users/*` and `/api/session/*`. All other routes require a user to be logged in.
