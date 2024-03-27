@@ -19,6 +19,7 @@
 |`owner_id`|integer|not null, foreign_key|
 * A project title is unique in the scope of its owner. I.E. An owner can't make two projects with the same name.  
     This will be implemented as `t.index [:title, :owner_id], unique: true`
+* `owner_id` is a foreign key to `users`
 
 ## `epics`
 |**column name**|**data type**|**details**|
@@ -28,17 +29,17 @@
 |`description`|string||
 |`project_id`|integer|not null, foreign_key|
 * An epic's title is unique within the scope of its project.
-
+* `project_id` is a foreign key to `projects`
 ## `tasks`
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|integer|not null, primary key|
 |`title`|string|not null|
 |`description`|string||
-|`status`|`(todo\|in_progress\|complete)`|not null, default(false)|
+|`status`|`(todo|in_progress\|complete)`|not null, default(false)|
 |`type`|string|not null|
 |`parent`|reference|not null, polymorphic|
 
 * type must be (`issue`|`task`|`checklist_item`)
 * title is unique within the scope of its epic.
-
+* `parent` is a polymorphic foreign key that points to either an `epic` or another `task`
