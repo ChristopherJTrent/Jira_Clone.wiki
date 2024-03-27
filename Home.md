@@ -5,3 +5,5 @@ Welcome to the Jira_Clone wiki!
 * [Feature List](feature-list)
 * [Schema](schema)
 * [Sample State](sample-state)
+* [API routes](api-routes)
+* [Frontend routes](frontend-routes)
