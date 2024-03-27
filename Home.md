@@ -1,6 +1,8 @@
 
 Welcome to the Jira_Clone wiki!
 
+[Link to the hosted site](example.com)
+
 # Jira Clone design documents
 * [Feature List](feature-list)
 * [Schema](schema)
