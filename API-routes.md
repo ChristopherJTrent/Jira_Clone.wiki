@@ -1,4 +1,8 @@
-* `API`
+### HTML routes
+`/` -> serves the react frontend
+
+### API routes
+* `/api`
     * `/users` ⇥ `UserController`
         * `GET` ⇥ `#index` - user list (for search)
 		* `POST` ⇥ `#create`
