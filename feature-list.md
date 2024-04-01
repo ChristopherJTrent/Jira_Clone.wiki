@@ -7,7 +7,7 @@ Jira is a project management platform that allows users to organize their work i
 * Backend (1 day)
     * users can sign up for an account
     * users can log in and log out
-    * a demo account (email: demo@example.com, password: demonstration) will be provided for showing the functionality of the site (This account will have minimal permissions)
+    * a demo account (email: demo@example.com, password: 1Demonstration!) will be provided for showing the functionality of the site (This account will have minimal permissions)
 * Frontend (2 days)
     * Users must log in in order to access any pages except '/'
     * Users are shown a login form when they press the "sign in" button
