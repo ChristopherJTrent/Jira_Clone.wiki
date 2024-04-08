@@ -55,12 +55,3 @@
 
 * `member_id` is a foreign key pointing to `users`
 * `project_id` is a foreign key pointing to `projects`
-
-## `active_registrations`
-|**column name**|**data type**|**details**|
-|-|-|-|
-|`id`|integer|not null, primary key|
-|`email`|string|not null|
-|`registration_token`|string|not null, unique|
-
-* registration_token is a randomly generated string that acts to verify a user's email address.
