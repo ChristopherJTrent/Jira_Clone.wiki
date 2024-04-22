@@ -29,12 +29,9 @@ Jira is a project management platform that allows users to organize their work i
 
 * A task can be assigned to a parent Epic to associate a smaller unit of work with a larger feature.
 * An issue can be raised and attached to an Epic to denote a problem with existing functionality.
-### 6. Notifications (3 days)
+### 6. Drag and Drop
 
-* When a user is invited to join a project as a collaborator, they will be sent an email. 
-> N.B. This functionality is only available when the invitee is already a user of the site.
-* When an issue is raised on an epic that a user is assigned to, that user will receive an email.
-* Users can unsubscribe from email notifications
-    * This can be done from the user profile page
-    * Each email sent will also include a one-click unsubscribe link. (Reg. Req., see: CAN-SPAM act)
+* tasks can be dragged between columns of an epic
+* tasks can be dragged between epics
+
 ### 7. Production README (6 hours)
